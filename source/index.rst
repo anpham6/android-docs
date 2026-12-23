@@ -1,5 +1,5 @@
 ===========
-squared 5.8
+squared 5.9
 ===========
 
 .. toctree::
