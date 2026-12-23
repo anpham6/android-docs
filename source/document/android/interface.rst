@@ -5,7 +5,6 @@ Interface
 .. highlight:: typescript
 
 .. code-block::
-  :emphasize-lines: 31,97,107,173,175,191,238,274-275,283-284,290
 
   class NodeUI extends Node {
       static baseline(list: NodeUI[], text?: boolean, image?: boolean): NodeUI | null;

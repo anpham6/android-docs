@@ -6,7 +6,6 @@ Interface
 =========
 
 .. code-block:: typescript
-  :emphasize-lines: 37
 
   interface UserResourceSettingsUI {
       targetAPI: number;

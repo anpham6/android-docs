@@ -5,7 +5,6 @@ Interface
 .. highlight::  typescript
 
 .. code-block::
-  :emphasize-lines: 7,45-48,56
 
   class Container<T> implements Iterable<T> {
       children: T[];
