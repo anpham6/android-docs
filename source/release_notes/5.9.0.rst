@@ -1,0 +1,84 @@
+=====
+5.9.0
+=====
+
+:right:`2026-12-25`
+
+.. highlight:: typescript
+
+.. rst-class:: release-notes
+
+ADDED
+=====
+
+.. code-block::
+  :caption: squared.base
+
+  interface AppProcessing {
+      cssRulePage: CSSRule[] | null;
+  }
+
+  interface CssRuleSession {
+      ruleText: [string, string];
+  }
+
+.. code-block::
+  :caption: squared.lib
+
+  /* client */
+
+  interface UserAgentFeatures {
+      RULES: {
+          VIEW_TRANSITION: boolean;
+      };
+      STYLE: {
+          SYMBOLS: boolean;
+          TYPED_OM: boolean;
+      };
+      ELEMENT: {
+          HEADING: boolean;
+      };      
+  }
+
+  /* css */
+
+  interface CSSStyleDeclaration {
+      cornerBottomLeftShape: string;
+      cornerBottomRightShape: string;
+      cornerBottomShape: string;
+      cornerEndEndShape: string;
+      cornerEndStartShape: string;
+      cornerInlineEndShape: string;
+      cornerInlineStartShape: string;
+      cornerLeftShape: string;
+      cornerShape: string;
+      cornerRightShape: string;
+      cornerStartEndShape: string;
+      cornerStartStartShape: string;
+      cornerTopLeftShape: string;
+      cornerTopRightShape: string;
+      cornerTopShape: string;
+  }
+
+  function isSupported(value: string): boolean;
+
+  /* dom */
+
+  type PseudoStyleElt = "::highlight(*)";
+
+.. rst-class:: release-notes
+
+CHANGED
+=======
+
+.. code-block::
+  :caption: squared.base
+
+  interface AppProcessing {
+      cssRuleData: Map<CSSRule, CssRuleSession[]>; // CssRuleSession
+  }
+
+.. code-block::
+  :caption: squared.lib.css
+
+  function parseEnv(element: HTMLElement | SVGElement, attr: CssStyleAttr, value: string): string; // attr
